@@ -1,0 +1,6 @@
+Marvel's Avengers - Mod Organizer 2 Support
+1.0.0 | zerger324 | MIT | Manual download
+Unofficial game support for Marvel's Avengers (Steam, Windows) in Mod Organizer 2. No mods included. Supports Steam detection, manual folder selection and save listing.
+Requires: Mod Organizer 2 with Basic Games.
+Credits: Mod Organizer Team — Basic Games framework.
+Image: instance.png
